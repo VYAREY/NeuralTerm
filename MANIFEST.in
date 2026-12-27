@@ -1,0 +1,5 @@
+include README.md test.py
+recursive-include docs *.md *.png *.gif
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include tools *.py

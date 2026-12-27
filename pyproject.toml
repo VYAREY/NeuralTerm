@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuralterm"
+version = "0.5.0"
+description = "Live training dashboards for Python terminals and desktop windows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+rich = ["rich>=13"]
+pixel = ["Pillow>=10.1"]
+graphics = ["Pillow>=10.1", "matplotlib>=3.7"]
+
+[project.scripts]
+neuralterm = "neuralterm.demo:main"
+
+[tool.setuptools]
+packages = ["neuralterm"]
+
+[tool.setuptools.package-data]
+neuralterm = ["py.typed"]
